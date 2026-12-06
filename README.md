@@ -8,6 +8,12 @@ dusk to find her grandmother's music box locked, the fire cold, and her cat
 Biscuit asleep on the rug. Help her light the cottage, find the little brass
 key, and open the music box so its lullaby can play again.
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/nurdiyanto-87/best-point-and-click-game-20261206-2000-entry/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/nurdiyanto-87/best-point-and-click-game-20261206-2000-entry/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+Bounty: [Make the best point and click game](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+
 ## How to play
 
 Serve the game and open it in a desktop browser:
